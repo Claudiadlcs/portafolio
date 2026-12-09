@@ -21,12 +21,18 @@ img.bw{filter:grayscale(1)}
 #modal{display:none}#modal.open{display:block}
 </style></head>
 <body>
-<header class="fixed top-0 inset-x-0 bg-white/90 backdrop-blur z-30 border-b ln" style="padding-top:env(safe-area-inset-top,0px)">
- <div class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
-  <span class="w-16"></span>
-  <nav class="nav cap flex gap-5 md:gap-9" id="nav"></nav>
-  <div class="cap w-16 text-right"><button id="en" class="on">EN</button> <span class="mute">/</span> <button id="es" class="mute">ES</button></div>
- </div>
+<header class="fixed top-0 inset-x-0 bg-white/90 backdrop-blur z-30 border-b ln">
+  <div class="border-b ln">
+    <div class="max-w-6xl mx-auto px-6 py-1.5 flex flex-wrap justify-between items-center text-[11px] mute">
+      <span>Diseñado y desarrollado por <strong class="font-normal text-black">Claudia De La Cruz</strong></span>
+      <span>© 2026 · Todos los derechos reservados.</span>
+    </div>
+  </div>
+  <div class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
+    <span class="w-16"></span>
+    <nav class="nav cap flex gap-5 md:gap-9" id="nav"></nav>
+    <div class="cap w-16 text-right"><button id="en" class="on">EN</button> <span class="mute">/</span> <button id="es">ES</button></div>
+  </div>
 </header>
 
 <main class="max-w-6xl mx-auto px-6">
@@ -69,14 +75,19 @@ img.bw{filter:grayscale(1)}
 </section>
 </main>
 
-<footer id="contact" class="border-t ln py-24 text-center px-6">
+<footer id="contact" class="border-t ln pt-24 pb-10 text-center px-6">
   <div class="flex flex-wrap justify-center gap-4 mt-10">
     <a href="https://www.linkedin.com/in/claudia-de-la-cruz-santos/" target="_blank" rel="noopener" class="btn">LINKEDIN</a>
-<a href="https://github.com/Claudiadlcs" target="_blank" rel="noopener" class="btn">GITHUB</a>
-<a href="mailto:claudiadelacruzsantos@gmail.com" class="btn">EMAIL</a>
-<button class="btn" id="copy" style="display:none"></button>
+    <a href="https://github.com/Claudiadlcs" target="_blank" rel="noopener" class="btn">GITHUB</a>
+    <a href="mailto:claudiadelacruzsantos@gmail.com" class="btn">EMAIL</a>
+    <button class="btn" id="copy" style="display:none"></button>
   </div>
   <p id="ok" class="cap mute mt-6 h-4 opacity-0 transition-opacity"></p>
+
+  <div class="max-w-6xl mx-auto mt-20 pt-8 border-t ln flex flex-wrap justify-between items-center gap-4 text-xs mute">
+    <span>Diseñado y desarrollado por <strong class="font-normal text-black">Claudia De La Cruz</strong></span>
+    <span>© 2026 · Todos los derechos reservados.</span>
+  </div>
 </footer>
 
 <div id="modal" class="fixed inset-0 z-40 bg-white overflow-y-auto" style="padding-top:env(safe-area-inset-top,0px)">
